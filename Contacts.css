@@ -1,0 +1,203 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+header{
+    background-color: #000102;
+    color: white;
+    padding: 5px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.qw1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 150px;
+}
+.we1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.er1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.qweee{  
+    color: #989AA9;
+   font-size: 15px;
+}
+nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+nav a{
+    text-decoration: none;
+    color: #DDDDE2;
+    font-size: 18px;
+}
+.rt1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+#sec7{
+    height: 1021px;
+}
+.hm1{
+    background-image: url(./bg\ image.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 460px;
+    display: flex;
+    flex-direction: column;
+    padding-top: 70px;
+    align-items: center;
+    gap: 20px;
+}
+.hm2{
+    height: 561px;
+}
+#ik{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 150px;
+    min-width: 1500px;
+    min-height: 700px;
+    background-color: #F0F0F1;
+}
+.yj{
+    display: flex;
+    flex-direction: column;
+    padding-right: 900px;
+    gap: 10px;
+    text-align: left;
+    color: white;
+    font-size: 25px;
+}
+.ik1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px 50px;
+    background-color: #012C88;
+    color: white;
+    font-size: 20px;
+}
+.ik3{
+    display: flex;
+    gap: 10px;
+}
+.ik4{
+    display: flex;
+    gap: 50px;
+}
+.eg{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+.eg1 h1{
+    font-size: 50px;
+    color: #03115F;
+}
+.eg2{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.eg3{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+#tv{
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 400px;
+}
+#tv1{
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 400px;
+    height: 80px;
+}
+.eg4{
+    display: flex;
+    gap: 20px;
+}
+.eg4 button{
+    background-color: #1E74EC;
+    color: white;
+    border: none;
+    padding: 10px 50px;
+    font-size: 18px;
+}
+.eg4 h2{
+    color: #84858F;
+    font-size: 15px;
+}
+.eg4 a{
+    color: #A960AB;
+}
+footer{
+    background-color: #03115F;
+    color: white;
+    padding: 50px;
+    text-align: center;
+}
+.ml{
+    display: flex;
+    justify-content: center;
+    text-align: left;
+    gap: 250px;
+}
+.ml1{
+    display: flex;
+    gap: 20px;
+    font-size: 20px;
+}
+.ml1 p{
+    color: #989AA9;
+}
+.ml2{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.ml12{
+    display: flex;
+    gap: 200px;
+    color: #989AA9;
+    font-size: 20px;
+}
+.tz{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.ml3{
+    display: flex;
+    gap: 700px;
+    padding-top: 50px;
+    padding-left: 170px;
+    
+}

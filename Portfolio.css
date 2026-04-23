@@ -1,0 +1,270 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+header{
+    background-color: #000102;
+    color: white;
+    padding: 5px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.qw1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 150px;
+}
+.we1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.er1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.qweee{  
+    color: #989AA9;
+   font-size: 15px;
+}
+nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+nav a{
+    text-decoration: none;
+    color: #DDDDE2;
+    font-size: 18px;
+}
+.rt1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+#sec1{
+    background-color: #F2F2F2;
+    padding: 50px 0;
+    gap: 50px;
+    background-image: url(unsplash_pb_lF8VWaPU.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+}
+.ty{
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    flex-direction: column;
+    padding-left: 200px;
+    padding-top: 100px;
+    text-align: left;
+    gap: 50px;
+    color: white;
+}
+.ty h1{
+    font-size: 60px;
+}   
+.ty p{
+    font-size: 30px;
+    color: #DDDDE2;
+}
+.ty h4{
+    font-size: 25px;
+    color: #989AA9;
+}
+.ty button{
+    background-color: #1E74EC;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    border-radius: 5px;
+}
+#sec2{
+    height: 400vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.yu{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: baseline;
+    gap: 50px;
+}
+.yu1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+.yu2{
+    display: flex;
+    flex-direction: column;
+    align-items: baseline;
+}
+.yu2 h2{
+    font-size: 30px;
+    color: #35417F;
+}
+.yu2 h3{
+    font-size: 20px;
+    color: #989AA9;
+}
+.yu1 h2{
+    font-size: 30px;
+    color: #35417F;
+}
+.yu1 h3{
+    font-size: 20px;
+    color: #989AA9;
+}
+#sec3{
+    height: 521px;
+}
+.th{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+.th h1{
+    font-size: 50px;
+    color: #03115F;
+}
+.ob{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 100px;
+}
+.obob{
+    display: flex;
+    gap: 50px;
+}
+#sec4{
+    background-color: #F2F2F2;
+    padding: 50px 0;
+    gap: 50px;
+    background-image: url(bg\ \(1\).png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+}
+.ty{
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    align-items: left;
+    gap: 50px;
+    padding-right: 800px;
+}
+.yu{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 20px;
+    color: white;
+}
+.yu h1{
+    font-size: 50px;
+}   
+.yu p{
+    font-size: 20px;
+    color: #DDDDE2;
+}
+.ui{
+    color: #1E74EC;
+}
+.io button{
+    background-color: #1E74EC;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    border-radius: 5px;
+}
+.op{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:150px;
+    font-size: 25px;
+    color: white;
+}
+.pa{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.pa h1{
+    font-size: 60px;
+}
+.as{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+footer{
+    background-color: #03115F;
+    color: white;
+    padding: 50px;
+    text-align: center;
+}
+.ml{
+    display: flex;
+    justify-content: center;
+    text-align: left;
+    gap: 250px;
+}
+.ml1{
+    display: flex;
+    gap: 20px;
+    font-size: 20px;
+}
+.ml1 p{
+    color: #989AA9;
+}
+.ml2{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.ml12{
+    display: flex;
+    gap: 200px;
+    color: #989AA9;
+    font-size: 20px;
+}
+.tz{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.ml3{
+    display: flex;
+    gap: 700px;
+    padding-top: 50px;
+    padding-left: 170px;
+    
+}

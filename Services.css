@@ -1,0 +1,485 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+header{
+    background-color: #000102;
+    color: white;
+    padding: 5px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.qw1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 150px;
+}
+.we1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.er1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.qweee{  
+    color: #989AA9;
+    font-size: 15px;
+}
+nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+nav a{
+    text-decoration: none;
+    color: #DDDDE2;
+    font-size: 18px;
+}
+.rt1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+#sec1{
+    background-color: #F2F2F2;
+    padding: 50px 0;
+    gap: 50px;
+    background-image: url(./unsplash_voM1Z9cGPCU.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+}
+.ty{
+    display: flex;
+    align-items: baseline;
+    flex-direction: column;
+    padding-left: 200px;
+    text-align: left;
+    gap: 50px;
+    color: white;
+}
+.ty h1{
+    font-size: 60px;
+}   
+.ty p{
+    font-size: 30px;
+    color: #DDDDE2;
+}
+.ty h4{
+    font-size: 25px;
+    color: #989AA9;
+}
+.ty button{
+    background-color: #1E74EC;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    border-radius: 5px;
+}
+#sec2{
+    height: 950px;
+}
+.yu{
+    display: flex;
+    align-items: baseline;
+    flex-direction: column;
+    padding-left: 200px;
+    text-align: left;
+    gap: 30px;
+}
+.yu h1{
+    font-size: 60px;
+}
+.yu h2{
+    font-size: 30px;
+    color: #989AA9;
+}
+.ui{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+.ui1 {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+}
+.ui2{
+    display: flex;
+    align-items: center;
+    text-align: left;
+    flex-direction: column;
+    gap: 20px;
+    background-color: #F8F9F9;
+    height: 250px;
+}
+.ui3{
+    display: flex;
+    text-align: left;
+    flex-direction: column;
+    gap: 20px;
+    background-color: #F8F9F9;
+    height: 250px;
+}
+.ui3 h3{
+    color: #1E74EC;
+}   
+.ui3 p{
+    color: #535670;
+}
+.op{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:150px;
+    font-size: 25px;
+    color: white;
+}
+#sec3{
+    height: 50vh;
+    background-color: #E6E8EF;
+    display: flex;
+    align-items: center;
+}
+.pa{
+    display: flex;
+    align-items: baseline;
+    flex-direction: column;
+    padding-left: 200px;
+    text-align: left;
+    gap: 50px;
+}
+.pa h1{
+    font-size: 60px;
+    color: #35417F;
+}
+.pa h2{
+    font-size: 30px;
+    color: #03115F;
+}
+.pa2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 170px;
+}
+.pa3{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    font-size: 20px;
+    gap: 20px;
+    color: #1E74EC;
+}
+#sec4{
+    height: 470vh;
+}
+.as{
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+    padding-top: 100px;
+}
+.sd{
+    display: flex;
+    padding-left: 200px;
+    gap: 150px;
+    
+}
+.sd1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 50px;
+}
+.sd2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    font-size: 30px;
+}
+.sd2 h1{
+    color: #1E74EC;
+}
+.sd2 h4{
+    color: #535670;
+}
+.sd3{
+    font-size: 30px;
+    color: #75788D;
+}
+.sd4{
+    display: flex;
+    gap: 20px;
+}
+.sd5{
+    display: flex;
+    flex-direction: column;
+}
+.sd5 p{
+    color: #75788D;
+}
+.sd5 button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    color: #A960AB;
+    background-color: white;
+    border: none;
+    width: 160px;
+    height: 50px;
+    font-size: 15px;
+}
+#sec5{
+    height: 80vh;
+    background-color: #F2F2F2;
+}
+.df{
+    display: flex;
+    align-items: baseline;
+    flex-direction: column;
+    padding-left: 200px;
+    text-align: left;
+    gap: 100px;
+}
+.df1{
+   font-size: 30px;
+   color: #03115F;
+}
+.fg2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+}
+.fg3{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+.fg4{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.gh1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 150px;
+    height: 200px;
+    background-color: #1E74EC;
+}
+.gh2{
+    display: flex;
+    flex-direction: column;
+    align-items: baseline;
+    padding-left: 50px;
+    justify-content: center;
+    gap: 20px;
+    width: 300px;
+    height: 200px;
+    background-color: white;
+}
+.gh2 h3{
+    color: #1E74EC;
+    font-size: 25px;
+}
+#sec6{
+    height: 1341px;
+}
+.hm1{
+    background-image: url(./bg\ image\ \(3\).png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 780px;
+    display: flex;
+    flex-direction: column;
+    padding-top: 70px;
+    align-items: center;
+    gap: 20px;
+}
+.yj{
+    display: flex;
+    flex-direction: column;
+    padding-right: 420px;
+    gap: 10px;
+    text-align: left;
+    color: white;
+    font-size: 25px;
+}
+.hm2{
+    height: 561px;
+}
+#ik{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 150px;
+    min-width: 1200px;
+    min-height: 1000px;
+    background-color: #F0F0F1;
+}
+.go{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+.go1{
+    display: flex;
+    gap: 75px;
+}
+.go12{
+    display: flex;
+    gap: 100px;
+}
+.go123{
+    display: flex;
+    gap: 335px;
+}
+.go1234{
+    display: flex;
+    flex-direction: column;
+    padding-left: 500px;
+    gap: 10px;
+}
+.go1234 p{
+    color: #989AA9;
+}
+.go1234 button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    background-color: #1E74EC;
+    border:none;
+    width: 200px;
+    height: 50px;
+    font-size: 20px;
+}
+.go2{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.go2 h1{
+    color: #000000;
+    font-size: 30px;
+}
+.go2 p{
+    color: #535670;
+    font-size: 20px;
+}
+.go3{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.go3 button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    color: #1E74EC;
+    border: 2px solid #1E74EC;
+    width: 200px;
+    height: 50px;
+    font-size: 20px;
+}
+#rm{
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    padding-left: 20px;
+    height: 40px;
+    width: 400px;
+    border: none;
+}
+#rm1 {
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    padding-left: 20px;
+    height: 80px;
+    width: 400px;
+    border: none;
+}
+.gogo{
+    display: flex;
+    justify-content: baseline;
+    padding-left: 20px;
+    align-items: center;
+    height: 50px;
+    background-color: #E6E8EF;
+    font-size: 11px;
+}
+.gogo a{
+    color: #A960AB;
+    text-decoration: none;
+}
+
+footer{
+    background-color: #03115F;
+    color: white;
+    padding: 50px;
+    text-align: center;
+}
+.ml{
+    display: flex;
+    justify-content: center;
+    text-align: left;
+    gap: 250px;
+}
+.ml1{
+    display: flex;
+    gap: 20px;
+    font-size: 20px;
+}
+.ml1 p{
+    color: #989AA9;
+}
+.ml2{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.ml12{
+    display: flex;
+    gap: 200px;
+    color: #989AA9;
+    font-size: 20px;
+}
+.tz{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.ml3{
+    display: flex;
+    gap: 700px;
+    padding-top: 50px;
+    padding-left: 170px;
+    
+}
